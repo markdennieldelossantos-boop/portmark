@@ -1,0 +1,341 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark-bg: #0f1419;
+    --card-bg: #1a1f2e;
+    --accent: #00d4ff;
+    --text-primary: #e4e4e7;
+    --text-secondary: #a1a1a6;
+    --border-color: #27293d;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+/* Main Content */
+.main-content {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 60px 40px;
+    min-height: 100vh;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+    .section h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: var(--accent);
+        border-bottom: 2px solid var(--accent);
+        padding-bottom: 10px;
+        display: inline-block;
+    }
+
+    .section h3 {
+        font-size: 18px;
+        margin-top: 20px;
+        margin-bottom: 12px;
+        color: var(--text-primary);
+    }
+
+    .section p {
+        color: var(--text-secondary);
+        margin-bottom: 12px;
+        line-height: 1.8;
+    }
+
+/* Profile Card */
+.profile-card {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.profile-main-pic {
+    width: 200px;
+    height: 200px;
+    border-radius: 8px;
+    border: 2px solid var(--accent);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.profile-card p {
+    flex: 1;
+}
+
+/* About Skills */
+.about-skills {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent);
+    margin-bottom: 25px;
+}
+
+    .about-skills p {
+        color: var(--text-secondary);
+        line-height: 1.8;
+    }
+
+/* Skills Container */
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.skills-box {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+    .skills-box h3 {
+        color: var(--accent);
+        margin-bottom: 15px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+/* Critical Thinking Box */
+.critical-thinking-box {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    border-top: 2px solid var(--accent);
+}
+
+    .critical-thinking-box h3 {
+        color: var(--accent);
+        margin-bottom: 12px;
+    }
+
+    .critical-thinking-box p {
+        color: var(--text-secondary);
+        line-height: 1.8;
+    }
+
+/* Contact Info */
+.contact-info {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--accent);
+}
+
+    .contact-info p {
+        margin-bottom: 10px;
+        color: var(--text-primary);
+    }
+
+    .contact-info a {
+        color: var(--accent);
+        text-decoration: none;
+    }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+/* Lists */
+.skills-list,
+.tech-skills,
+.seminars-list {
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+    .skills-list li,
+    .tech-skills li,
+    .seminars-list li {
+        padding: 8px 0 8px 20px;
+        color: var(--text-secondary);
+        position: relative;
+        line-height: 1.6;
+    }
+
+        .skills-list li:before,
+        .tech-skills li:before,
+        .seminars-list li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+/* Education Items */
+.education-item {
+    background-color: var(--card-bg);
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent);
+}
+
+    .education-item h4 {
+        color: var(--accent);
+        margin-bottom: 6px;
+        font-size: 16px;
+    }
+
+    .education-item p {
+        margin-bottom: 4px;
+        font-size: 14px;
+    }
+
+    .education-item .location {
+        color: var(--text-secondary);
+        font-style: italic;
+        font-size: 13px;
+    }
+
+/* Experience Items */
+.experience-item {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--accent);
+}
+
+    .experience-item h4 {
+        color: var(--accent);
+        margin-bottom: 10px;
+        font-size: 16px;
+    }
+
+    .experience-item p {
+        margin-bottom: 8px;
+        line-height: 1.7;
+        font-size: 14px;
+    }
+
+/* Project Items */
+.project-item {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.project-video {
+    width: 100%;
+    height: 200px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    background-color: #000;
+}
+
+.project-item h4 {
+    color: var(--accent);
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.project-item p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.tech-stack {
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 40px 20px;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .profile-card {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .profile-main-pic {
+        width: 150px;
+        height: 150px;
+        margin: 0 auto;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .project-image {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-content {
+        padding: 30px 12px;
+    }
+
+    .section h2 {
+        font-size: 22px;
+    }
+
+    .section h3 {
+        font-size: 16px;
+    }
+
+    .profile-main-pic {
+        width: 120px;
+        height: 120px;
+    }
+
+    .project-image {
+        height: 150px;
+    }
+
+    .contact-info,
+    .education-item,
+    .experience-item,
+    .project-item {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
